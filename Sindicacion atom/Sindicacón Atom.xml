@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Laura de la Torre Gamez — Fotografía</title>
+  <subtitle>Portafolio fotográfico, series visuales y formación en fotografía.</subtitle>
+  <link href="https://tudominio.com/" rel="alternate" type="text/html" />
+  <link href="https://tudominio.com/atom.xml" rel="self" type="application/atom+xml" />
+  <id>https://tudominio.com/atom.xml</id>
+  <updated>2026-12-01T00:00:00+01:00</updated>
+  <author>
+    <name>Laura de la Torre Gamez</name>
+    <email>lauradelatorregamez97@gmail.com</email>
+  </author>
+
+  <entry>
+    <title>Retrato en estudio</title>
+    <link href="https://tudominio.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://tudominio.com/#foto-retrato-estudio</id>
+    <updated>2026-12-01T00:00:00+01:00</updated>
+    <category term="retrato" label="Retrato" />
+    <summary>Iluminación controlada, gesto natural y composición limpia.</summary>
+  </entry>
+
+  <entry>
+    <title>Naturaleza y luz</title>
+    <link href="https://tudominio.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://tudominio.com/#foto-naturaleza-luz</id>
+    <updated>2026-12-01T00:00:00+0100</updated>
+    <category term="naturaleza" label="Naturaleza" />
+    <summary>Luz suave, texturas orgánicas y atmósfera tranquila.</summary>
+  </entry>
+
+  <entry>
+    <title>Arquitectura urbana</title>
+    <link href="https://tudominio.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://tudominio.com/#foto-arquitectura-urbana</id>
+    <updated>2026-12-01T00:00:00+0100</updated>
+    <category term="arquitectura" label="Arquitectura" />
+    <summary>Geometría, líneas, sombras y volúmenes en el espacio.</summary>
+  </entry>
+
+  <entry>
+    <title>Paisaje y calma</title>
+    <link href="https://tudominio.com/#galeria" rel="alternate" type="text/html" />
+    <id>https://tudominio.com/#foto-paisaje-calma</id>
+    <updated>2026-12-01T00:00:00+0100</updated>
+    <category term="naturaleza" label="Naturaleza" />
+    <summary>Escenas serenas y horizontes amplios con énfasis en el color.</summary>
+  </entry>
+
+  <entry>
+    <title>Estudios y Formación — Grado Superior en Fotografía</title>
+    <link href="https://tudominio.com/#estudios" rel="alternate" type="text/html" />
+    <id>https://tudominio.com/#estudios-formacion</id>
+    <updated>2026-12-01T00:00:00+0100</updated>
+    <category term="formacion" label="Formación" />
+    <summary>Ciclo Formativo de Grado Superior en Fotografía en la Escuela de Arte Mateo Inurria (Córdoba).</summary>
+  </entry>
+</feed>
