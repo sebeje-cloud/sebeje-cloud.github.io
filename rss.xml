@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Laura de la Torre Gamez — Fotografía</title>
+    <link>https://Porfolio_fotográfico.com/</link>
+    <description>Portafolio fotográfico, series visuales y formación en fotografía de Laura de la Torre Gamez.</description>
+    <language>es</language>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0100</lastBuildDate>
+    <atom:link href="https://Porfolio_fotográfico.com/rss.xml" rel="self" type="application/rss+xml" />
+
+    <item>
+      <title>Retrato en estudio</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-retrato-estudio</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Retrato</category>
+      <description>Serie de retrato en estudio: iluminación controlada, gesto natural y composición limpia.</description>
+    </item>
+
+    <item>
+      <title>Naturaleza y luz</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-naturaleza-luz</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Naturaleza</category>
+      <description>Fotografía de naturaleza centrada en la luz suave, texturas orgánicas y atmósfera tranquila.</description>
+    </item>
+
+    <item>
+      <title>Arquitectura urbana</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-arquitectura-urbana</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Arquitectura</category>
+      <description>Estudio geométrico de líneas, sombras y volúmenes en el espacio urbano.</description>
+    </item>
+
+    <item>
+      <title>Paisaje y calma</title>
+      <link>https://Porfolio_fotográfico.com/#galeria</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#foto-paisaje-calma</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Naturaleza</category>
+      <description>Escenas serenas y horizontes amplios con énfasis en el color y la profundidad.</description>
+    </item>
+
+    <item>
+      <title>Estudios y Formación — Grado Superior en Fotografía</title>
+      <link>https://Porfolio_fotográfico.com/#estudios</link>
+      <guid isPermaLink="false">https://Porfolio_fotográfico.com/#estudios-formacion</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <category>Formación</category>
+      <description>Ciclo Formativo de Grado Superior en Fotografía en la Escuela de Arte Mateo Inurria (Córdoba).</description>
+    </item>
+  </channel>
+</rss>
