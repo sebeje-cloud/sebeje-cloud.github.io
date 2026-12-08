@@ -1,0 +1,90 @@
+/* PALETA (colores tomados de la imagen de referencia)
+   #6c783a verde oliva · #306447 verde oscuro · #caee65 lima · #b3ed92 verde claro
+   #96ecca menta · #b1dd4d verde amarillento · #5d9660 verde medio
+   #193c28 / #20452f / #225536 verdes profundos · #090907 casi negro · #30332b gris oliva */
+
+html[data-tema="negro-morado"] {
+  --color-1: #090907;
+  --color-2: #193c28;
+  --color-3: #20452f;
+  --color-4: #30332b;
+  --color-5: #225536;
+
+  --cristal-fondo: rgba(9, 9, 7, 0.6);
+  --cristal-fondo-alt: rgba(9, 9, 7, 0.8);
+  --cristal-tarjeta: rgba(9, 9, 7, 0.65);
+  --cristal-borde: rgba(202, 238, 101, 0.4);
+  --cristal-borde-hover: rgba(202, 238, 101, 0.85);
+
+  --texto-principal: #b3ed92;
+  --texto-secundario: #96ecca;
+  --acento-principal: #caee65;
+  --acento-secundario: #b1dd4d;
+  --texto-sobre-acento: #090907;
+  --sombra-cristal: 0 14px 36px rgba(9, 9, 7, 0.65);
+
+  --foco-inmediato: rgba(150, 236, 202, 0.28);
+  --halo-suave-1: rgba(202, 238, 101, 0.2);
+  --halo-suave-2: rgba(93, 150, 96, 0.25);
+  --color-onda-clic: rgba(202, 238, 101, 0.75);
+
+  --orbe-color-1: rgba(93, 150, 96, 0.35);
+  --orbe-color-2: rgba(150, 236, 202, 0.22);
+  --orbe-color-3: rgba(177, 221, 77, 0.22);
+}
+
+html[data-tema="negro-morado"] .orbe-luz,
+html[data-tema="negro-morado"] #fondo-reactivo-raton {
+  mix-blend-mode: screen;
+}
+
+html[data-tema="negro-morado"] .boton-cristal,
+html[data-tema="negro-morado"] .boton-filtro,
+html[data-tema="negro-morado"] .enlace-lateral,
+html[data-tema="negro-morado"] .boton-cerrar {
+  background: rgba(25, 60, 40, 0.84);
+  color: var(--texto-principal);
+  border-color: var(--cristal-borde);
+}
+
+html[data-tema="negro-morado"] .boton-cristal:hover,
+html[data-tema="negro-morado"] .boton-filtro:hover,
+html[data-tema="negro-morado"] .enlace-lateral:hover {
+  background: rgba(202, 238, 101, 0.2);
+  border-color: var(--cristal-borde-hover);
+  box-shadow: 0 6px 20px rgba(202, 238, 101, 0.25);
+}
+
+html[data-tema="negro-morado"] .boton-filtro.activo,
+html[data-tema="negro-morado"] .boton-acento,
+html[data-tema="negro-morado"] .boton-cerrar:hover {
+  background: var(--acento-principal);
+  color: var(--texto-sobre-acento);
+  border-color: var(--acento-principal);
+  box-shadow: 0 6px 20px rgba(202, 238, 101, 0.35);
+}
+
+html[data-tema="negro-morado"] .enlace-nav:hover {
+  background: rgba(202, 238, 101, 0.16);
+  color: var(--acento-principal);
+}
+
+html[data-tema="negro-morado"] .pildora-seccion,
+html[data-tema="negro-morado"] .etiqueta-indicacion,
+html[data-tema="negro-morado"] .caja-formacion,
+html[data-tema="negro-morado"] .modulo-lateral,
+html[data-tema="negro-morado"] .panel-exif,
+html[data-tema="negro-morado"] .marco-imagen-lightbox {
+  background: rgba(25, 60, 40, 0.72);
+}
+
+html[data-tema="negro-morado"] .caja-modal {
+  background: rgba(9, 9, 7, 0.94);
+  color: var(--texto-principal);
+  box-shadow: 0 24px 64px rgba(9, 9, 7, 0.85);
+}
+
+html[data-tema="negro-morado"] .telon-oscuro,
+html[data-tema="negro-morado"] .ventana-modal {
+  background: rgba(9, 9, 7, 0.78);
+}
